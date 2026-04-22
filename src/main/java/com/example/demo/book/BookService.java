@@ -1,5 +1,13 @@
 package com.example.demo.book;
 
-public class BookService {
+import org.springframework.stereotype.Service;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+class BookService {
+	
+	private final BookRepository bookRepository;
 
 }

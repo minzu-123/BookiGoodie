@@ -1,5 +1,7 @@
 package com.example.demo.book;
 
-public class BookRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+interface BookRepository extends JpaRepository<Book, Long>{
 
 }
